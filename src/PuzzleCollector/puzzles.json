@@ -1,4 +1,5 @@
 [
+  { "solution": "fight", "print_date": "2026-12-04", "days_since_launch": 1994 },
   { "solution": "radar", "print_date": "2026-12-03", "days_since_launch": 1993 },
   { "solution": "dorky", "print_date": "2026-12-02", "days_since_launch": 1992 },
   { "solution": "sauce", "print_date": "2026-12-01", "days_since_launch": 1991 },
