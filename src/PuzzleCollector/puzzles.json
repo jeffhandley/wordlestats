@@ -1,4 +1,5 @@
 [
+  { "solution": "quiet", "print_date": "2026-12-09", "days_since_launch": 1999 },
   { "solution": "smoky", "print_date": "2026-12-08", "days_since_launch": 1998 },
   { "solution": "diode", "print_date": "2026-12-07", "days_since_launch": 1997 },
   { "solution": "rally", "print_date": "2026-12-06", "days_since_launch": 1996 },
