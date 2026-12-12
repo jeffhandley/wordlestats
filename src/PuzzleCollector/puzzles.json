@@ -1,4 +1,5 @@
 [
+  { "solution": "agave", "print_date": "2026-12-12", "days_since_launch": 2002 },
   { "solution": "zilch", "print_date": "2026-12-11", "days_since_launch": 2001 },
   { "solution": "sappy", "print_date": "2026-12-10", "days_since_launch": 2000 },
   { "solution": "quiet", "print_date": "2026-12-09", "days_since_launch": 1999 },
