@@ -1,4 +1,5 @@
 [
+  { "solution": "react", "print_date": "2026-12-26", "days_since_launch": 2016 },
   { "solution": "swift", "print_date": "2026-12-25", "days_since_launch": 2015 },
   { "solution": "abode", "print_date": "2026-12-24", "days_since_launch": 2014 },
   { "solution": "hedge", "print_date": "2026-12-23", "days_since_launch": 2013 },
