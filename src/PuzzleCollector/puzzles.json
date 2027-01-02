@@ -1,4 +1,5 @@
 [
+  { "solution": "corps", "print_date": "2027-01-02", "days_since_launch": 2023 },
   { "solution": "lyric", "print_date": "2027-01-01", "days_since_launch": 2022 },
   { "solution": "shiny", "print_date": "2026-12-31", "days_since_launch": 2021 },
   { "solution": "timid", "print_date": "2026-12-30", "days_since_launch": 2020 },
